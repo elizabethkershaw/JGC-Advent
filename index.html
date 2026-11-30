@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#796eec">
+  <title>Advent Calendar · Journee Girls Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@600&amp;display=swap">
+  <link rel="stylesheet" href="./calendar.css">
+  <script defer src="./doors.js"></script>
+  <script defer src="./calendar.js"></script>
+</head>
+<body>
+  <main aria-label="Journee Girls Club advent calendar">
+    <div class="scene"><div class="calendar-frame"><div id="board" aria-label="Calendar doors"></div></div></div>
+    <p id="status" aria-live="polite"></p>
+    <noscript>Please enable JavaScript to open your advent calendar.</noscript>
+  </main>
+  <details id="clock-panel" hidden>
+    <summary>Test clock · <span id="clock-mode">Live GMT</span></summary>
+    <label for="gmt-time">Simulate date and time (GMT)</label>
+    <input id="gmt-time" type="datetime-local">
+    <div><button data-time="12:59">12:59</button> <button data-time="13:00">13:00</button> <button data-time="14:00">14:00</button> <button>Use real time</button></div>
+  </details>
+  <dialog id="reveal" aria-labelledby="gift-title" aria-describedby="description claim">
+    <div class="snow" aria-hidden="true"></div>
+    <article tabindex="-1">
+      <img class="logo" src="./club-logo.svg" alt="Journee Girls Club">
+      <h1 id="gift-title"></h1>
+      <p id="description"></p>
+      <section><strong>How to claim</strong><p id="claim"></p></section>
+      <img class="signature" src="./signature.png" alt="Love, Elizabeth xx">
+    </article>
+    <div class="confetti" aria-hidden="true"></div>
+  </dialog>
+</body>
+</html>
