@@ -49,7 +49,6 @@ strong { display: block; margin-bottom: 4px; }
 @keyframes pop { from { opacity: 0; transform: scale(.94); } }
 @keyframes snow { to { transform: translate(var(--drift),105vh); } }
 @keyframes burst { 0% { opacity: 0; } 8% { opacity: 1; } 65% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--x),var(--y)) rotate(var(--spin)); } }
-@media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation: none !important; transition: none !important; } .snow,.confetti { display: none; } }
 #clock-panel { position: fixed; z-index: 5; top: 10px; right: 10px; max-width: calc(100vw - 20px); padding: 8px 12px; border: 1px solid #dcd4f4; border-radius: 10px; background: #fffcff; color: #3f3966; font: 14px/1.45 Arial,sans-serif; box-shadow: 0 3px 14px #201d3326; }
 #clock-panel summary, #clock-panel button { cursor: pointer; }
 #clock-panel label, #clock-panel input { display: block; margin: 8px 0; }

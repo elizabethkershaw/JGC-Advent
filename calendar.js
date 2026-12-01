@@ -1,6 +1,5 @@
 const board = document.querySelector("#board");
 const dialog = document.querySelector("#reveal");
-const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 let opening = false;
 let boundaryTimer;
 let revealTimer;
@@ -47,7 +46,7 @@ function makeDoor(gift, index, {day: today, available}) {
     // Establish the closed transform before the first animated frame.
     slot.querySelector(".leaf").getBoundingClientRect();
     slot.classList.add("open");
-    revealTimer = setTimeout(() => revealGift(gift), reducedMotion.matches ? 0 : 860);
+    revealTimer = setTimeout(() => revealGift(gift), 860);
   });
   return slot;
 }
@@ -98,7 +97,7 @@ function revealGift(gift) {
   if (!clockPanel.hidden) dialog.append(clockPanel);
   dialog.showModal();
   dialog.querySelector("article").focus();
-  if (!reducedMotion.matches) celebrate();
+  celebrate();
 }
 
 function render() {
